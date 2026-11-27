@@ -37,7 +37,7 @@ server in use before you start.
    runs exactly the code the user's WM would run after a restart:
 
    ```bash
-   SANDBOX=.claude/skills/awesome-verify/sandbox.sh
+   SANDBOX=.agents/skills/awesome-verify/sandbox.sh
    id=$("${SANDBOX}" start)            # prints the display number, e.g. 3
    ```
 
